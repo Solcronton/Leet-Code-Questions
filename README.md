@@ -56,6 +56,7 @@ leet code questions
 | [0006-zigzag-conversion](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0012-integer-to-roman) |
+| [0020-valid-parentheses](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0043-multiply-strings](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0058-length-of-last-word) |
@@ -269,4 +270,12 @@ leet code questions
 | ------- |
 | [0048-rotate-image](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0048-rotate-image) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Solcronton/Leet-Code-Questions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
