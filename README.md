@@ -30,6 +30,7 @@ leet code questions
 | [0219-contains-duplicate-ii](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0283-move-zeroes) |
+| [0300-longest-increasing-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0300-longest-increasing-subsequence) |
 | [0396-rotate-function](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0396-rotate-function) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Solcronton/Leet-Code-Questions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Solcronton/Leet-Code-Questions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
@@ -98,6 +99,7 @@ leet code questions
 | [0069-sqrtx](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0268-missing-number) |
+| [0300-longest-increasing-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0300-longest-increasing-subsequence) |
 | [0400-nth-digit](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0400-nth-digit) |
 ## Newton's Method
 |  |
@@ -254,6 +256,7 @@ leet code questions
 | [0091-decode-ways](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0097-interleaving-string) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0300-longest-increasing-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0300-longest-increasing-subsequence) |
 | [0396-rotate-function](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0396-rotate-function) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Memoization
@@ -279,4 +282,8 @@ leet code questions
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0020-valid-parentheses) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
