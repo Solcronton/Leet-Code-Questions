@@ -52,6 +52,7 @@ leet code questions
 | [0202-happy-number](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0344-reverse-string) |
+| [0392-is-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0392-is-subsequence) |
 ## String
 |  |
 | ------- |
@@ -69,6 +70,7 @@ leet code questions
 | [0299-bulls-and-cows](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0299-bulls-and-cows) |
 | [0344-reverse-string](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0392-is-subsequence) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Solcronton/Leet-Code-Questions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [3248-snake-in-matrix](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3248-snake-in-matrix) |
 ## Math
@@ -258,6 +260,7 @@ leet code questions
 | [0097-interleaving-string](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0097-interleaving-string) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0300-longest-increasing-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0300-longest-increasing-subsequence) |
+| [0392-is-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0392-is-subsequence) |
 | [0396-rotate-function](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0396-rotate-function) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Memoization
