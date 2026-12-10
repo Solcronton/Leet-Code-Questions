@@ -68,6 +68,7 @@ leet code questions
 | [0072-edit-distance](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0097-interleaving-string) |
+| [0168-excel-sheet-column-title](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0168-excel-sheet-column-title) |
 | [0299-bulls-and-cows](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0299-bulls-and-cows) |
 | [0344-reverse-string](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0389-find-the-difference) |
@@ -88,6 +89,7 @@ leet code questions
 | [0067-add-binary](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0070-climbing-stairs) |
+| [0168-excel-sheet-column-title](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0258-add-digits) |
