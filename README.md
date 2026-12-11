@@ -96,6 +96,7 @@ leet code questions
 | [0263-ugly-number](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0342-power-of-four) |
 | [0396-rotate-function](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0396-rotate-function) |
 | [0400-nth-digit](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0400-nth-digit) |
 | [3360-stone-removal-game](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3360-stone-removal-game) |
@@ -185,6 +186,7 @@ leet code questions
 | [0191-number-of-1-bits](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0389-find-the-difference) |
 | [0401-binary-watch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0401-binary-watch) |
 ## String Matching
@@ -213,6 +215,7 @@ leet code questions
 | [0050-powx-n](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0342-power-of-four) |
 ## Simulation
 |  |
 | ------- |
