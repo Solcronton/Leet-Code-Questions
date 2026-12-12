@@ -34,6 +34,7 @@ leet code questions
 | [0283-move-zeroes](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0300-longest-increasing-subsequence) |
 | [0396-rotate-function](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0396-rotate-function) |
+| [0645-set-mismatch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0645-set-mismatch) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Solcronton/Leet-Code-Questions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Solcronton/Leet-Code-Questions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2210-count-hills-and-valleys-in-an-array) |
@@ -147,6 +148,7 @@ leet code questions
 | [0268-missing-number](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0268-missing-number) |
 | [0299-bulls-and-cows](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0299-bulls-and-cows) |
 | [0389-find-the-difference](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0389-find-the-difference) |
+| [0645-set-mismatch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0645-set-mismatch) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -166,6 +168,7 @@ leet code questions
 | [0217-contains-duplicate](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0389-find-the-difference) |
+| [0645-set-mismatch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0645-set-mismatch) |
 ## Counting
 |  |
 | ------- |
@@ -189,6 +192,7 @@ leet code questions
 | [0342-power-of-four](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0389-find-the-difference) |
 | [0401-binary-watch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0401-binary-watch) |
+| [0645-set-mismatch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0645-set-mismatch) |
 ## String Matching
 |  |
 | ------- |
