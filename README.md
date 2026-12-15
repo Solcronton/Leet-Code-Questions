@@ -70,6 +70,7 @@ leet code questions
 | [0091-decode-ways](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0097-interleaving-string) |
 | [0168-excel-sheet-column-title](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0168-excel-sheet-column-title) |
+| [0205-isomorphic-strings](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0242-valid-anagram) |
 | [0299-bulls-and-cows](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0299-bulls-and-cows) |
 | [0344-reverse-string](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0344-reverse-string) |
@@ -144,6 +145,7 @@ leet code questions
 | [0012-integer-to-roman](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0012-integer-to-roman) |
 | [0169-majority-element](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0202-happy-number) |
+| [0205-isomorphic-strings](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0242-valid-anagram) |
