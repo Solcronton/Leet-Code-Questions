@@ -105,6 +105,7 @@ leet code questions
 | [0342-power-of-four](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0342-power-of-four) |
 | [0396-rotate-function](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0396-rotate-function) |
 | [0400-nth-digit](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0400-nth-digit) |
+| [0492-construct-the-rectangle](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0492-construct-the-rectangle) |
 | [3360-stone-removal-game](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3360-stone-removal-game) |
 ## Binary Search
 |  |
