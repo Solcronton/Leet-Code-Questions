@@ -33,6 +33,7 @@ leet code questions
 | [0268-missing-number](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0300-longest-increasing-subsequence) |
+| [0349-intersection-of-two-arrays](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0396-rotate-function](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0396-rotate-function) |
 | [0645-set-mismatch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0645-set-mismatch) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Solcronton/Leet-Code-Questions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
@@ -55,6 +56,7 @@ leet code questions
 | [0283-move-zeroes](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0345-reverse-vowels-of-a-string) |
+| [0349-intersection-of-two-arrays](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0392-is-subsequence) |
 ## String
 |  |
@@ -115,6 +117,7 @@ leet code questions
 | [0162-find-peak-element](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0300-longest-increasing-subsequence) |
+| [0349-intersection-of-two-arrays](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0400-nth-digit](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0400-nth-digit) |
 ## Newton's Method
 |  |
@@ -155,6 +158,7 @@ leet code questions
 | [0242-valid-anagram](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0268-missing-number) |
 | [0299-bulls-and-cows](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0299-bulls-and-cows) |
+| [0349-intersection-of-two-arrays](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0645-set-mismatch) |
 ## Divide and Conquer
@@ -176,6 +180,7 @@ leet code questions
 | [0217-contains-duplicate](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0645-set-mismatch) |
 ## Counting
