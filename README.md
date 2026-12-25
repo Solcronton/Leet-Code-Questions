@@ -109,6 +109,7 @@ leet code questions
 | [0396-rotate-function](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0396-rotate-function) |
 | [0400-nth-digit](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0400-nth-digit) |
 | [0492-construct-the-rectangle](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0492-construct-the-rectangle) |
+| [0672-bulb-switcher-ii](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0672-bulb-switcher-ii) |
 | [3360-stone-removal-game](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3360-stone-removal-game) |
 ## Binary Search
 |  |
@@ -135,11 +136,13 @@ leet code questions
 | ------- |
 | [0100-same-tree](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0101-symmetric-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0672-bulb-switcher-ii) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0101-symmetric-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0672-bulb-switcher-ii) |
 ## Binary Tree
 |  |
 | ------- |
@@ -208,6 +211,7 @@ leet code questions
 | [0389-find-the-difference](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0389-find-the-difference) |
 | [0401-binary-watch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0401-binary-watch) |
 | [0645-set-mismatch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0672-bulb-switcher-ii) |
 ## String Matching
 |  |
 | ------- |
