@@ -40,6 +40,7 @@ leet code questions
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Solcronton/Leet-Code-Questions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [3248-snake-in-matrix](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3248-snake-in-matrix) |
+| [3842-toggle-light-bulbs](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3842-toggle-light-bulbs) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Two Pointers
 |  |
@@ -165,6 +166,7 @@ leet code questions
 | [0349-intersection-of-two-arrays](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0645-set-mismatch) |
+| [3842-toggle-light-bulbs](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -187,6 +189,7 @@ leet code questions
 | [0349-intersection-of-two-arrays](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0645-set-mismatch) |
+| [3842-toggle-light-bulbs](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -247,6 +250,7 @@ leet code questions
 | [0258-add-digits](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0258-add-digits) |
 | [3248-snake-in-matrix](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3248-snake-in-matrix) |
 | [3360-stone-removal-game](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3842-toggle-light-bulbs) |
 ## Number Theory
 |  |
 | ------- |
