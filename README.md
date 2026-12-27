@@ -85,6 +85,7 @@ leet code questions
 | [0459-repeated-substring-pattern](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0459-repeated-substring-pattern) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Solcronton/Leet-Code-Questions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [3248-snake-in-matrix](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3248-snake-in-matrix) |
+| [3894-traffic-signal-color](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -112,6 +113,7 @@ leet code questions
 | [0492-construct-the-rectangle](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0492-construct-the-rectangle) |
 | [0672-bulb-switcher-ii](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0672-bulb-switcher-ii) |
 | [3360-stone-removal-game](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -251,6 +253,7 @@ leet code questions
 | [3248-snake-in-matrix](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3248-snake-in-matrix) |
 | [3360-stone-removal-game](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
