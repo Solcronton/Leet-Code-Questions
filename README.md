@@ -40,6 +40,7 @@ leet code questions
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Solcronton/Leet-Code-Questions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [3248-snake-in-matrix](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3248-snake-in-matrix) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3842-toggle-light-bulbs) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
@@ -218,6 +219,7 @@ leet code questions
 | [0401-binary-watch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0401-binary-watch) |
 | [0645-set-mismatch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0645-set-mismatch) |
 | [0672-bulb-switcher-ii](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## String Matching
 |  |
 | ------- |
@@ -304,6 +306,7 @@ leet code questions
 | [0300-longest-increasing-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0300-longest-increasing-subsequence) |
 | [0392-is-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0392-is-subsequence) |
 | [0396-rotate-function](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0396-rotate-function) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Memoization
 |  |
@@ -340,4 +343,16 @@ leet code questions
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
