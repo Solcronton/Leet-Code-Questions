@@ -38,6 +38,7 @@ leet code questions
 | [0645-set-mismatch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0645-set-mismatch) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Solcronton/Leet-Code-Questions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Solcronton/Leet-Code-Questions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [3248-snake-in-matrix](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3248-snake-in-matrix) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
@@ -86,6 +87,7 @@ leet code questions
 | [0392-is-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0392-is-subsequence) |
 | [0459-repeated-substring-pattern](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0459-repeated-substring-pattern) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Solcronton/Leet-Code-Questions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3248-snake-in-matrix](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3248-snake-in-matrix) |
 | [3894-traffic-signal-color](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3894-traffic-signal-color) |
 ## Math
@@ -170,6 +172,7 @@ leet code questions
 | [0349-intersection-of-two-arrays](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0645-set-mismatch) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
@@ -199,6 +202,7 @@ leet code questions
 | ------- |
 | [0169-majority-element](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0169-majority-element) |
 | [0299-bulls-and-cows](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0299-bulls-and-cows) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
