@@ -40,6 +40,7 @@ leet code questions
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Solcronton/Leet-Code-Questions/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2210-count-hills-and-valleys-in-an-array) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [3248-snake-in-matrix](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3248-snake-in-matrix) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3842-toggle-light-bulbs) |
@@ -196,6 +197,7 @@ leet code questions
 | [0349-intersection-of-two-arrays](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0645-set-mismatch) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [3842-toggle-light-bulbs](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
@@ -287,6 +289,7 @@ leet code questions
 | [0011-container-with-most-water](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0055-jump-game) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Quicksort
 |  |
@@ -351,6 +354,7 @@ leet code questions
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Solcronton/Leet-Code-Questions/tree/master/1791-find-center-of-star-graph) |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2497-maximum-star-sum-of-a-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
@@ -360,4 +364,8 @@ leet code questions
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Solcronton/Leet-Code-Questions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2497-maximum-star-sum-of-a-graph](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2497-maximum-star-sum-of-a-graph) |
 <!---LeetCode Topics End-->
