@@ -126,6 +126,7 @@ leet code questions
 | [0069-sqrtx](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0400-nth-digit](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0400-nth-digit) |
@@ -368,4 +369,8 @@ leet code questions
 |  |
 | ------- |
 | [2497-maximum-star-sum-of-a-graph](https://github.com/Solcronton/Leet-Code-Questions/tree/master/2497-maximum-star-sum-of-a-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Solcronton/Leet-Code-Questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
